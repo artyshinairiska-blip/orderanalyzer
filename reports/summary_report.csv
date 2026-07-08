@@ -1,0 +1,4 @@
+file,total_delivered,total_amount,average_amount,status,error_message
+1.csv,0,0.0,0.0,error,Найдены лишние колонки: {'Unnamed: 5'}
+order_10000.csv,1417,1069477.83,754.75,success,
+order_100000.csv,14287,10874402.61,761.14,success,
